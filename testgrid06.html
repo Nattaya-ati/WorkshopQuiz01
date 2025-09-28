@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>testgrid06</title>
+  </head>
+  <body style="background-color: #ffffff; margin: 0; min-height: 100vh">
+    <table
+      style="
+        border-collapse: separate;
+        border-spacing: 10px;
+        background-color: #ffffff; /* สีของช่องว่าง */
+        width: 100%;
+        height: 100vh;
+        text-align: center;
+        font-family: sans-serif;
+        font-weight: bold;
+        font-size: 1.5em;
+        color: white;
+      "
+    >
+      <tr style="height: 5%">
+        <td colspan="2" style="background-color: #d8ffb3"></td>
+      </tr>
+
+      <tr style="height: 20%">
+        <td colspan="2" style="background-color: #ff9966"></td>
+      </tr>
+
+      <tr style="height: 10%">
+        <td style="background-color: #ff99cc"></td>
+        <td style="background-color: #009999"></td>
+      </tr>
+
+      <tr style="height: 10%">
+        <td style="background-color: #00cc33"></td>
+        <td style="background-color: #3333cc"></td>
+      </tr>
+      
+      <tr style="height: 10%">
+        <td colspan="2" style="background-color: #ff3333"></td>
+      </tr>
+
+      <tr style="height: 15%">
+        <td colspan="2" style="background-color: #66d9e3"></td>
+      </tr>
+
+      <tr style="height: 15%">
+        <td colspan="2" style="background-color: #993300"></td>
+      </tr>
+      
+      <tr style="height: 5%">
+        <td colspan="2" style="background-color: #9966ff"></td>
+      </tr>
+    </table>
+  </body>
+</html>
+
+<!-- โค้ดนี้ใช้แท็ก `<table>` เพื่อสร้างเลย์เอาต์เว็บแบบเต็มหน้าจอที่ประกอบด้วยแถบสีต่างๆ โดยมีโครงสร้างที่เรียบง่ายแต่ชัดเจน
+
+***
+
+### ## การตั้งค่าหน้าเว็บและกรอบตาราง
+
+ส่วนแรกของโค้ดเป็นการเตรียมพื้นที่สำหรับเลย์เอาต์:
+
+* **`<body>`**: ถูกตั้งค่าให้มี `margin: 0` เพื่อลบระยะขอบ และ `min-height: 100vh` เพื่อให้แน่ใจว่าความสูงของหน้าเว็บจะ**เต็มความสูงของหน้าจอ**เป็นอย่างน้อย
+* **`<table>`**: ถูกกำหนดให้ `width: 100%` และ `height: 100vh` เพื่อให้ตัวตารางเอง**ขยายขนาดจนเต็มพื้นที่**ของ `<body>`
+* **`border-spacing: 10px`**: เป็นคำสั่งสำคัญที่ใช้สร้าง**ช่องว่างสีขาวขนาด 10px** ระหว่างเซลล์สีแต่ละช่อง (ทำงานร่วมกับ `border-collapse: separate`)
+
+***
+
+### ## โครงสร้างและ Logic ของ Layout
+
+
+
+หัวใจของเลย์เอาต์นี้คือการจัดเรียงเซลล์ (`<td>`) ภายในตารางที่มีโครงสร้างพื้นฐานเป็น **8 แถว และ 2 คอลัมน์**
+
+* **แถวที่เป็นแถบยาว:** แถวที่ 1, 2, 5, 6, 7 และ 8 เป็นแถบยาวเต็มความกว้าง ในโค้ดจึงใช้ **`colspan="2"`** เพื่อให้เซลล์ (`<td>`) เดียวขยายเต็มทั้ง 2 คอลัมน์
+* **แถวที่ถูกแบ่งครึ่ง:** แถวที่ 3 และ 4 เป็นส่วนที่ถูกแบ่งครึ่ง ในโค้ดจึงประกอบด้วยเซลล์ (`<td>`) สองเซลล์วางเรียงต่อกันในแต่ละแถว เพื่อสร้างเอฟเฟกต์แบบ side-by-side
+* **สัดส่วน:** `height` ของแต่ละแถว (`<tr>`) ถูกกำหนดเป็นเปอร์เซ็นต์เพื่อให้สัดส่วนโดยรวมของเลย์เอาต์มีความสมดุลครับ 👍 -->
